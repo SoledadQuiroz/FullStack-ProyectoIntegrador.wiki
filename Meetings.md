@@ -1,0 +1,1 @@
+**12/09** primera reunión para definir proyectos a presentar.
