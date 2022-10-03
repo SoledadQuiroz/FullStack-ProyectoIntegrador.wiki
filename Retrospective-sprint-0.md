@@ -1,0 +1,1 @@
+Retrospective del sprint 0 en el siguiente [Tablero](https://ideaboardz.com/for/Sprint%200,%20grupo%2040/4668955)
