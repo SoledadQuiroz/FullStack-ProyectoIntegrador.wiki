@@ -5,4 +5,14 @@
 * **26/09** Sprint planning meeting. Revisión y definición de las características del proyecto. División de tareas para la documentación correspondiente.
 * **1/10** revisamos punto por punto para controlar y terminar de definir el documento ieee-830.
 * **2/10** Carga de datos en documento IEEE830 de acuerdo a la tarea asignada a cada colaborador.
+# SPRINT 1
+En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
+1. Maximiliano, Máximo y Soledad: 
+> * Estructura HTML, semántica y estilos CSS
+> * Navegabilidad - Links funcionales. Responsive
+> * BOOTSTRAP.
+2. Braian, Iara y Cristian: 
+> Modelado de DB. DER, Modelo Relacional.
+3. Lucas, Julian y Gerardo: 
+> Abstracción y Modularización en MVC. 
 * **11/10** Maximiliano y Soledad, reunión para organizar detalles del front-end.
