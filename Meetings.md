@@ -3,7 +3,7 @@
 # SPRINT 0
 * **12/09** primera reunión para definir proyectos a presentar.
 * **26/09** Sprint planning meeting. Revisión y definición de las características del proyecto. División de tareas para la documentación correspondiente.
-* **1/10** revisamos punto por punto para controlar y terminar de definir el documento ieee-830.
+* **1/10** Revisamos punto por punto para controlar y terminar de definir el documento ieee-830.
 * **2/10** Carga de datos en documento IEEE830 de acuerdo a la tarea asignada a cada colaborador.
 # SPRINT 1
 En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
