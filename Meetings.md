@@ -17,3 +17,4 @@ En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
 > Abstracción y Modularización en MVC. 
 * **11/10** Maximiliano y Soledad, reunión para organizar detalles del front-end.
 * **14/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Modificación de algunas cosas del proyecto. Se unieron Iara para hablar sobre la BD y Lucas por el MVC.
+* **16/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Merge de la rama en la que estuvimos trabajando con la rama main.
