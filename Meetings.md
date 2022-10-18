@@ -18,3 +18,6 @@ En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
 * **11/10** Maximiliano y Soledad, reunión para organizar detalles del front-end.
 * **14/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Modificación de algunas cosas del proyecto. Se unieron Iara para hablar sobre la BD y Lucas por el MVC.
 * **16/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Merge de la rama en la que estuvimos trabajando con la rama main.
+* **17/10** Reunion de retrospectiva del sprint 1
+# SPRINT 2
+* **17/10** Se realizo el sprint planning meeting y se dividio el equipo en dos para realizar las tareas de frontend y backend
