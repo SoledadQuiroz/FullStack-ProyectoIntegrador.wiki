@@ -9,7 +9,7 @@
     - **tarea**: Agregar mas información y mejorar el diseño en general.
     - **solución**: se añadió el isologo de la pagina y se agregaron algunos detalles para mejorar el diseño general.
 
-* **Definir layout general: RESUELTO **
+* **Definir layout general: RESUELTO**
     - **tarea**:  Se debería definir una forma estándar para hacer el layout general de la pagina para que todos los elementos principales (header, nav y 
       footer) se visualicen en la misma proporción.
     - **solución**: el layout general se realiza con "grid-template-area" en conjunto con "grid-template-rows/columns" y los elementos de la pagina (header, 
