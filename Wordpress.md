@@ -48,3 +48,9 @@ web/redes sociales)
 
 **Tarea 2:** Creación de Usuarios, asignado a Braian Oviedo
 > **Estado:** Completa
+
+**Tarea 3:** Crear Menú, asignada a: Iara Silva
+> **Estado:** En progresó
+
+**Tarea 9: Página Contacto, asignada a: Soledad Quiroz
+> **Estado:** En progresó
