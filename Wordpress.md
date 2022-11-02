@@ -43,3 +43,8 @@ web/redes sociales)
 10. Crear al menos una etiqueta por cada tecnología nombrada.
 > * Luego en experiencia laboral debe de etiquetar cada entrada con al menos una de las etiquetas creadas.
 > * Por ejemplo, si tiene una entrada titulada “Proyecto académico con Python”, deberá etiquetarlo con “Python”.
+
+### Tareas Asignadas:
+
+**Creación de Usuarios**, asignada a: Braian Oviedo
+> **Estado:** Completa
