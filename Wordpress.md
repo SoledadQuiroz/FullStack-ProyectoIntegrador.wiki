@@ -1,0 +1,1 @@
+* **01/11** Compramos un hosting para wordpress
