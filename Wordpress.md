@@ -1,7 +1,6 @@
 ### Enunciado:
 
-Utilizando la herramienta WordPress, crear un sitio web con la presentación de su 
-grupo como desarrolladores
+Utilizando la herramienta WordPress, crear un sitio web con la presentación de su grupo como desarrolladores
 
 ### Consignas especificas:
 1. Crear un sitio WordPress, para que lleve por título su nombre de grupo “**Grupo x**” y como subtítulo “**Portfolio profesional**”.
@@ -22,15 +21,11 @@ grupo como desarrolladores
 
 5. La opción de **Presentación** deberá publicar las consignas de valoración del trabajo, junto con un listado de los integrantes del grupo que las aceptan. Esta página será la portada de su sitio
 
-6. La opción Integrantes desplegará un submenú con el nombre y apellido de cada 
-integrante del grupo.
-> * Al hacer clic en el nombre respectivo deberá de mostrar su Currículum Vitae 
-(CV).
+6. La opción Integrantes desplegará un submenú con el nombre y apellido de cada integrante del grupo.
+> * Al hacer clic en el nombre respectivo deberá de mostrar su Currículum Vitae (CV).
 > * Cada CV debe estar publicado por el propietario del mismo.
 
-7. En la opción de **Tecnologías** debe crear una subopción por cada tecnología que 
-conozca como grupo; por ejemplo si conoce “Python, MySql y Wordpress” deberá 
-crear una subopción para cada una.
+7. En la opción de **Tecnologías** debe crear una subopción por cada tecnología que conozca como grupo; por ejemplo si conoce “Python, MySql y Wordpress” deberá crear una subopción para cada una.
 > * Cada subopción debe constar de una página en donde explique en qué consiste y para qué sirve esa tecnología.
 
 8. En la opción **Experiencia laboral** deberá mostrar la categoría “**Experiencia**”; en la misma deberá crear, en forma de blog, al menos 3 (tres) entradas en la que comente 
@@ -52,5 +47,8 @@ web/redes sociales)
 **Tarea 3:** Crear Menú, asignada a: Iara Silva
 > **Estado:** En progresó
 
-**Tarea 9: Página Contacto, asignada a: Soledad Quiroz
+**Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a: TODOS
+> **Estado:** Pendiente
+
+**Tarea 9:** Página Contacto, asignada a: Soledad Quiroz
 > **Estado:** En progresó
