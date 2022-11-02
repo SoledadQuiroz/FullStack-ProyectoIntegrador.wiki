@@ -2,6 +2,8 @@
 
 Utilizando la herramienta WordPress, crear un sitio web con la presentación de su grupo como desarrolladores
 
+***
+
 ### Consignas especificas:
 1. Crear un sitio WordPress, para que lleve por título su nombre de grupo “**Grupo x**” y como subtítulo “**Portfolio profesional**”.
 
@@ -38,6 +40,8 @@ web/redes sociales)
 10. Crear al menos una etiqueta por cada tecnología nombrada.
 > * Luego en experiencia laboral debe de etiquetar cada entrada con al menos una de las etiquetas creadas.
 > * Por ejemplo, si tiene una entrada titulada “Proyecto académico con Python”, deberá etiquetarlo con “Python”.
+
+***
 
 ### Tareas Asignadas:
 **Tarea 1:** Colocar titulos del sitio WordPress, asignado a **Braian Oviedo**
