@@ -21,3 +21,25 @@ grupo como desarrolladores
 4. La opción **Inicio** deberá permitir volver al home del sitio en cualquier momento.
 
 5. La opción de **Presentación** deberá publicar las consignas de valoración del trabajo, junto con un listado de los integrantes del grupo que las aceptan. Esta página será la portada de su sitio
+
+6. La opción Integrantes desplegará un submenú con el nombre y apellido de cada 
+integrante del grupo.
+> * Al hacer clic en el nombre respectivo deberá de mostrar su Currículum Vitae 
+(CV).
+> * Cada CV debe estar publicado por el propietario del mismo.
+
+7. En la opción de **Tecnologías** debe crear una subopción por cada tecnología que 
+conozca como grupo; por ejemplo si conoce “Python, MySql y Wordpress” deberá 
+crear una subopción para cada una.
+> * Cada subopción debe constar de una página en donde explique en qué consiste y para qué sirve esa tecnología.
+
+8. En la opción **Experiencia laboral** deberá mostrar la categoría “**Experiencia**”; en la misma deberá crear, en forma de blog, al menos 3 (tres) entradas en la que comente 
+brevemente su experiencia laboral como grupo o proyectos en los que se involucraron. (Puede incluir los proyectos académicos).
+> * Cada entrada deberá corresponderse con esta categoría.
+
+9. En la opción **Contacto** debe mostrar al menos 3 (tres) formas de contacto mediante las cuales, aquellos interesados en contratarlo, puedan hacerlo. (Ej: e-mail/página 
+web/redes sociales)
+
+10. Crear al menos una etiqueta por cada tecnología nombrada.
+> * Luego en experiencia laboral debe de etiquetar cada entrada con al menos una de las etiquetas creadas.
+> * Por ejemplo, si tiene una entrada titulada “Proyecto académico con Python”, deberá etiquetarlo con “Python”.
