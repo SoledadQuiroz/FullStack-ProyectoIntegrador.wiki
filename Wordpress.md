@@ -50,5 +50,8 @@ web/redes sociales)
 **Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a: TODOS
 > **Estado:** Pendiente
 
+**Tarea 7:** Crear subopciones por cada tecnología que conozca el grupo, asignado a: Lucas Moyano
+> **Estado:** En progresó
+
 **Tarea 9:** Página Contacto, asignada a: Soledad Quiroz
 > **Estado:** En progresó
