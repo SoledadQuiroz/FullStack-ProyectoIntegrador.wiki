@@ -54,7 +54,10 @@ web/redes sociales)
 > **Estado:** En progresó
 
 **Tarea 4:** Configurar Inicio, asignado a **Cristian Valles**
-> **Estado:** En progreso
+> **Estado:** En progresó
+
+**Tarea 5:** Realizar página Presentación, asignado a **Cristian Valles**
+> **Estado:** En progresó
 
 **Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a **TODOS**
 > **Estado:** Pendiente
