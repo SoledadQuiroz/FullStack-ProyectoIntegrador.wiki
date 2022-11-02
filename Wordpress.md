@@ -44,14 +44,17 @@ web/redes sociales)
 **Tarea 2:** Creación de Usuarios, asignado a Braian Oviedo
 > **Estado:** Completa
 
-**Tarea 3:** Crear Menú, asignada a: Iara Silva
+**Tarea 3:** Crear Menú, asignada a Iara Silva
 > **Estado:** En progresó
 
-**Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a: TODOS
+**Tarea 4:** Configurar Inicio, asignado a Cristian Valles
+> **Estado:** En progreso
+
+**Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a TODOS
 > **Estado:** Pendiente
 
-**Tarea 7:** Crear subopciones por cada tecnología que conozca el grupo, asignado a: Lucas Moyano
+**Tarea 7:** Crear subopciones por cada tecnología que conozca el grupo, asignado a Lucas Moyano
 > **Estado:** En progresó
 
-**Tarea 9:** Página Contacto, asignada a: Soledad Quiroz
+**Tarea 9:** Página Contacto, asignada a Soledad Quiroz
 > **Estado:** En progresó
