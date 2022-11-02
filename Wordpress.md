@@ -46,5 +46,5 @@ web/redes sociales)
 
 ### Tareas Asignadas:
 
-**Creación de Usuarios**, asignada a: Braian Oviedo
+**Tarea 2:** Creación de Usuarios, asignado a Braian Oviedo
 > **Estado:** Completa
