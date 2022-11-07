@@ -58,8 +58,9 @@ web/redes sociales)
 **Tarea 5:** Realizar página Presentación, asignado a **Cristian Valles**
 > **Estado:** En progresó
 
-**Tarea 6:** Crear submenús de cada integrante y cargar CV, asiganda a **TODOS**
+**Tarea 6:** Crear submenús de cada integrante y cargar CV, asignada a **TODOS**
 > **Estado:** Pendiente
+>> Soledad Quiroz: Completo 6/11.
 
 **Tarea 7:** Crear subopciones por cada tecnología que conozca el grupo, asignado a **Lucas Moyano**
 > **Estado:** En progresó
@@ -68,7 +69,7 @@ web/redes sociales)
 > **Estado:** En progresó
 
 **Tarea 9:** Página Contacto, asignada a **Soledad Quiroz**
-> **Estado:** En progresó
+> **Estado:** Completo 6/11.
 
 **Tarea 10:** Crear etiquetas, asignado a **Maximo Nieto**
 > **Estado:** En progresó
