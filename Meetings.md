@@ -20,5 +20,6 @@ En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
 * **16/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Merge de la rama en la que estuvimos trabajando con la rama main.
 * **17/10** Reunion de retrospectiva del sprint 1
 # SPRINT 2
-* **17/10** Se realizo el sprint planning meeting y se dividio el equipo en dos para realizar las tareas de frontend y backend
+* **17/10** Se realizo el sprint planning meeting y se dividio el equipo en dos para realizar las tareas de frontend y backend.
 * **30/10** Reunion del equipo Backend para ver el progreso y resolver dudas.
+* **10/11** Reunion para ver los temas pendientes y definir el contenido del video demo del proyecto.
