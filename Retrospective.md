@@ -6,3 +6,5 @@ Lo trabajamos en el siguiente [Tablero](https://ideaboardz.com/for/Retrospective
 Tablero específico para quienes trabajaron en [Back-end](https://ideaboardz.com/for/SPRINT%201%20BACK/4685843)
 
 Tablero específico para quienes trabajaron en [Front-end](https://ideaboardz.com/for/SPRINT%201%20FRONT/4685846)
+# Sprint 2
+Lo trabajamos en el siguiente [Tablero](https://ideaboardz.com/for/Sprint%202/4723108)
