@@ -47,29 +47,29 @@ web/redes sociales)
 >**Estado:** Completo
 
 **Tarea 2:** Creación de Usuarios, asignado a **Braian Oviedo**
-> **Estado:** Completa
+> **Estado:** Completo
 
 **Tarea 3:** Crear Menú, asignada a **Iara Silva**
-> **Estado:** En progresó
+> **Estado:** Completo 
 
 **Tarea 4:** Configurar Inicio, asignado a **Cristian Valles**
-> **Estado:** En progresó
+> **Estado:** Completo
 
 **Tarea 5:** Realizar página Presentación, asignado a **Cristian Valles**
-> **Estado:** En progresó
+> **Estado:** Completo
 
 **Tarea 6:** Crear submenús de cada integrante y cargar CV, asignada a **TODOS**
-> **Estado:** Pendiente
+> **Estado:** Completo
 >> Soledad Quiroz: Completo 6/11.
 
 **Tarea 7:** Crear subopciones por cada tecnología que conozca el grupo, asignado a **Lucas Moyano**
-> **Estado:** En progresó
+> **Estado:** Completo
 
 **Tarea 8:** Crear categoria Experiencia, asignado a **Maximiliano Nastrai**
-> **Estado:** En progresó
+> **Estado:** Completo
 
 **Tarea 9:** Página Contacto, asignada a **Soledad Quiroz**
 > **Estado:** Completo 6/11.
 
 **Tarea 10:** Crear etiquetas, asignado a **Maximo Nieto**
-> **Estado:** En progresó
+> **Estado:** Completo
