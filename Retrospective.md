@@ -11,7 +11,7 @@ Lo trabajamos en el siguiente [Tablero](https://ideaboardz.com/for/Sprint%202/47
 
 ***
 
-# Sprint 0 - SEGUNDO AÑO:
+# Sprint 0 - SEGUNDO AÑO
 Se realizaron las siguientes tareas:
 - Actualización de documentación.
 - Creación de issues / tareas de desarrollador.
