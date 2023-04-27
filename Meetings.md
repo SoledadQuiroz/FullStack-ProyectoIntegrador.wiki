@@ -1,11 +1,11 @@
 [Google Drive](https://drive.google.com/drive/folders/1i1b461o9N6_dbfp7pebNU77bH33VqfFg)
-
-# SPRINT 0 - PRIMER AÑO
+# PRIMER AÑO
+## SPRINT 0
 * **12/09** primera reunión para definir proyectos a presentar.
 * **26/09** Sprint planning meeting. Revisión y definición de las características del proyecto. División de tareas para la documentación correspondiente.
 * **1/10** Revisamos punto por punto para controlar y terminar de definir el documento ieee-830.
 * **2/10** Carga de datos en documento IEEE830 de acuerdo a la tarea asignada a cada colaborador.
-# SPRINT 1 - PRIMER AÑO
+## SPRINT 1
 En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
 1. Maximiliano, Máximo y Soledad: 
 > * Estructura HTML, semántica y estilos CSS
@@ -19,11 +19,19 @@ En el grupo se decidió dividirnos en 3 para trabajar en lo siguiente:
 * **14/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Modificación de algunas cosas del proyecto. Se unieron Iara para hablar sobre la BD y Lucas por el MVC.
 * **16/10** Reunión del team Front-end: Maximiliano, Máximo y Soledad. Merge de la rama en la que estuvimos trabajando con la rama main.
 * **17/10** Reunion de retrospectiva del sprint 1
-# SPRINT 2 - PRIMER AÑO
+## SPRINT 2
 * **17/10** Se realizo el sprint planning meeting y se dividio el equipo en dos para realizar las tareas de frontend y backend.
 * **30/10** Reunion del equipo Backend para ver el progreso y resolver dudas.
 * **10/11** Reunion para ver los temas pendientes y definir el contenido del video demo del proyecto.
 
 ***
-# SPRINT 1 - SEGUNDO AÑO
-** 24/04 ** se realizó una reunión para dividir las tareas y organizar como trabajar en este sprint.
+# SEGUNDO AÑO
+## SPRINT 1
+* **24/04** Se realizó una reunión para dividir las tareas y organizar como trabajar en este sprint.
+Acordamos trabajar en dos subgrupos (frontend y backend):
+1. Frontend (Maximiliano, Soledad, Braian y Iara)
+> * Crear aplicación Angular
+> * Crear componentes (deben contener el código HTML y CSS)
+> * Crear sistema de navegación.
+2. Backend (Cristian y Lucas)
+> * Actualizar la BD (agregar todo lo referente a la tienda virtual)
