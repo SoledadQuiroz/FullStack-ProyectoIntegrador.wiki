@@ -35,3 +35,4 @@ Acordamos trabajar en dos subgrupos (frontend y backend):
 > * Crear sistema de navegación.
 2. Backend (Cristian y Lucas)
 > * Actualizar la BD (agregar todo lo referente a la tienda virtual)
+* **02/05** Se realizo una reunión para controlar los avances en el frontend y backend
