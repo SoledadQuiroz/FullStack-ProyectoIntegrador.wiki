@@ -20,3 +20,12 @@ Se realizaron las siguientes tareas:
 - Actualización de documentación.
 - Creación de issues / tareas de desarrollador.
 - Elección de Scrum Master (Maximiliano Nastrai)
+
+## Sprint 1
+Se realizaron las siguientes tareas:
+- Se crearon los componentes necesarios para cada seccion del sitio web en Angular.
+- Se paso todo el HTML y CSS a los componentes.
+- Se hizo el enrutamiento.
+- Se creo la tienda virtual.
+- Se creo una nueva BD para la tienda virtual
+- Se creo un diagrama de clases
