@@ -36,3 +36,7 @@ Acordamos trabajar en dos subgrupos (frontend y backend):
 2. Backend (Cristian y Lucas)
 > * Actualizar la BD (agregar todo lo referente a la tienda virtual)
 * **02/05** Se realizo una reunión para controlar los avances en el frontend y backend
+## SPRINT 2
+* **17/05** Se realizó una reunión para comprobar el progreso tanto del frontend como del backend, en la misma pudimos comprobar lo siguiente:
+> 1. En el frontend se aplicaron los requisitos de este sprint y se avanzo más con la creación de la tienda virutal.
+> 2. En el backend aún quedan algunos puntos a resolver pero se espera poder llegar en el plazo fijado.
