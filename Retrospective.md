@@ -29,3 +29,13 @@ Se realizaron las siguientes tareas:
 - Se creo la tienda virtual.
 - Se creo una nueva BD para la tienda virtual
 - Se creo un diagrama de clases
+
+## Sprint 2
+Se realizaron las tareas correspondiente al sprint 2:
+- Se utilizó una API Rest que se creo en django para mostrar información de diversos cultivos.
+- Se injecto la API a los componentes utilizando un servicio y un observable.
+- Se siguio mejorando la tienda virtual.
+- Se crearon las clases necesarias en Django según la bd creada en MySQL.
+- Se creo un ABM de Productos.
+- Se estableció el sistema de usuarios en Django-admin.
+> La integrante **Silva Bayón Iara Solange** debido a problemas personales no pudo trabajar en este Sprint. 
