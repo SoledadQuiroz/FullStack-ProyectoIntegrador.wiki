@@ -47,4 +47,5 @@ Con respecto a las tareas correspondientes del sprint 3:
 - No se logro realizar el login de usuarios
 - No se logro implemetar los roles de administrador y usuario
 > La integrante **Silva Bayón Iara Solange** continua sin poder aportar en el proyecto.
-> Él integrante **Maximo Nieto** no fue capas de inscribirse correctamente en segundo año pero nos olvidamos de reportar esto al comienzo del proyecto, Por lo cual no participa en el proyecto.
+
+> Él integrante **Maximo Nieto** no fue capas de inscribirse correctamente en segundo año pero nos olvidamos de reportar esto al comienzo del proyecto, Por lo cual no participa en el mismo.
