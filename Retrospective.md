@@ -39,3 +39,12 @@ Se realizaron las tareas correspondiente al sprint 2:
 - Se creo un ABM de Productos.
 - Se estableció el sistema de usuarios en Django-admin.
 > La integrante **Silva Bayón Iara Solange** debido a problemas personales no pudo trabajar en este Sprint. 
+
+## Sprint 3
+Con respecto a las tareas correspondientes del sprint 3:
+- Se logro incorporar los formularios reactivos.
+- Se logro la conexion con el backend.
+- No se logro realizar el login de usuarios
+- No se logro implemetar los roles de administrador y usuario
+> La integrante **Silva Bayón Iara Solange** continua sin poder aportar en el proyecto.
+> Él integrante **Maximo Nieto** no fue capas de inscribirse correctamente en segundo año pero nos olvidamos de reportar esto al comienzo del proyecto, Por lo cual no participa en el proyecto.
