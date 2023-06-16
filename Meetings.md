@@ -40,3 +40,10 @@ Acordamos trabajar en dos subgrupos (frontend y backend):
 * **17/05** Se realizó una reunión para comprobar el progreso tanto del frontend como del backend, en la misma pudimos comprobar lo siguiente:
 > 1. En el frontend se aplicaron los requisitos de este sprint y se avanzo más con la creación de la tienda virutal.
 > 2. En el backend aún quedan algunos puntos a resolver pero se espera poder llegar en el plazo fijado.
+## SPRINT 3
+> No se pudo concertar ninguna reunión.
+## SPRINT 4
+* **14/06** En la reunión se vio el avance del grupo.
+>* De parte del front se pudo realizar las vistas para los usuarios registrados y se probó con la api de reqrest.
+>* En el back aún hay complicaciones en la creación del modelo del usuario para la auntenticación pero se prevé poder solucionarlo antes de la fecha de entrega
+>* Se hablo sobre el video demo a presentar y como lo haremos.
