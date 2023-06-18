@@ -56,4 +56,5 @@ Con respecto a las tareas correspondientes del sprint 3:
 ## Sprint 4
 Con respecto a las tareas correspondientes del sprint 4:
 - Elección de Scrum Master (Braian Oviedo)
-- Se lograron implementar las tareas pendientes del sprint anterior
+- Se lograron implementar las tareas pendientes del sprint anterior.
+- Aún debemos solucionar errores en la autenticación y algunas funciones relacionadas a estos.
