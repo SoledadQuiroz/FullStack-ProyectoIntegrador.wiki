@@ -47,3 +47,4 @@ Acordamos trabajar en dos subgrupos (frontend y backend):
 >* De parte del front se pudo realizar las vistas para los usuarios registrados y se probó con la api de reqrest.
 >* En el back aún hay complicaciones en la creación del modelo del usuario para la auntenticación pero se prevé poder solucionarlo antes de la fecha de entrega
 >* Se hablo sobre el video demo a presentar y como lo haremos.
+* **16/06** En la reunión se hablo sobre la api para el registro de usuarios
