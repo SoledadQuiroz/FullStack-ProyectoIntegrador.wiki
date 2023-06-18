@@ -23,6 +23,7 @@ Se realizaron las siguientes tareas:
 
 ## Sprint 1
 Se realizaron las siguientes tareas:
+- Elección de Scrum Master (Maximiliano Nastrai)
 - Se crearon los componentes necesarios para cada seccion del sitio web en Angular.
 - Se paso todo el HTML y CSS a los componentes.
 - Se hizo el enrutamiento.
@@ -32,6 +33,7 @@ Se realizaron las siguientes tareas:
 
 ## Sprint 2
 Se realizaron las tareas correspondiente al sprint 2:
+- Elección de Scrum Master (Braian Oviedo)
 - Se utilizó una API Rest que se creo en django para mostrar información de diversos cultivos.
 - Se injecto la API a los componentes utilizando un servicio y un observable.
 - Se siguio mejorando la tienda virtual.
@@ -42,6 +44,7 @@ Se realizaron las tareas correspondiente al sprint 2:
 
 ## Sprint 3
 Con respecto a las tareas correspondientes del sprint 3:
+- Elección de Scrum Master (Braian Oviedo)
 - Se logro incorporar los formularios reactivos.
 - Se logro la conexion con el backend.
 - No se logro realizar el login de usuarios
@@ -49,3 +52,6 @@ Con respecto a las tareas correspondientes del sprint 3:
 > La integrante **Silva Bayón Iara Solange** continua sin poder aportar en el proyecto.
 
 > Él integrante **Maximo Nieto** no fue capas de inscribirse correctamente en segundo año pero nos olvidamos de reportar esto al comienzo del proyecto, Por lo cual no participa en el mismo.
+
+## Sprint 4
+Con respecto a las tareas correspondientes del sprint 4:
