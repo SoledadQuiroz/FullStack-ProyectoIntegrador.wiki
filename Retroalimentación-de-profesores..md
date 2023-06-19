@@ -1,3 +1,68 @@
+# SEGUNDO AÑO
+
+## Rúbrica Sprint 0
+* Logra conectarse al repositorio GitHub (colaboradores). LOGRADO
+
+![image](https://github.com/SoledadQuiroz/FullStack-ProyectoIntegrador/assets/87397976/2defc3d5-3393-4935-ad4b-5fc7a4eab799)
+
+* Logra agregar Issues como Historia de Usuarios, respetando la nomenclatura sugerida. LOGRADO
+
+* Logra crear Milestone por Sprints. LOGRADO
+
+* Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo. LOGRADO. Se
+sugiere, en la wiki utilizar el orden inverso. Es decir, las últimas ceremonias deberán verse primero. Se sugiere, para las reuniones
+de “temas pendientes”, entiendo retrospective identificar como equipo aquellas fortalezas y debilidades. En función de las
+debilidades definir un “plan de acción”. Esto hace a la mejora continua.
+
+* Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos. LOGRADO. Se sugiere ir completando y
+mantener actualizada la ficha de documento.
+
+* Utiliza Kanban (Product Backlog, ToDo, In process, Finished). LOGRADO
+
+* Logra realizar un MERGE a la rama principal del proyecto (MAIN en el code de GitHub). LOGRADO.
+
+## Rúbrica Sprint 1
+
+* Logra crear SPA con módulos, componentes y routing en Angular (HOME, REGISTRO, LOGIN, DASHBOARD, PRODUCTO o
+SERVICIOS, entre otros). EN PROCESO. Falta trabajo de routing (configurar las rutas en app-routing.module.ts). Muy buen trabajo
+en relación a componentes!! Muy linda la app estéticamente!
+
+* Logra mejorar el diseño  CONCEPTUAL (DER) en base a los nuevos requerimientos (e-commerce). LOGRADO. Se sugiere en la
+entidad ventas eliminar el id_venta y dejar como clave principal compuesta el id_producto e id_factura. (relación de n:m). Se
+sugiere también, cambiar el nombre Ventas por “Detalle de Factura” dado que permite leer mejor el modelo de datos.
+
+* Logra mejorar el modelo de datos LÓGICO (Normalización y Modelo relacional) en base a los nuevos requerimientos (ecommerce). EN PROCESO. Se sugiere eliminar la relación de Factura, Provincia dado que la relación Factura y Ciudad lo resuelve.
+Tener ambas relaciones en la tabla Factura puede ocasionar problemas de integridad en los datos. Tabla Usuarios, no puede tener
+un atributo provincia, ni ciudad dado que la relación está dada por la clave foránea id_ciudad. ¿A qué se refieren con fecha de
+apertura y fecha de cierre?
+
+* Logra mejorar el diseño FÍSICO (Script de la DB en MySQL) en base a los nuevos requerimientos (e-commerce). EN PROCESO. (en base a lo anterior)
+
+* Logra crear diagramas casos de uso. LOGRADO.
+
+* Logra crear diagramas de clase (E-commerce). EN PROCESO. Se sugiere:
+Clase carrito de compras. Se sugiere que el método calcular total sea una atributo calculado. Ej. total. ¿Puede comprar más de una unidad del mismo producto? Si este es el caso, agregar la cantidad. Clase usuario. Falta el apellido. Se sugiere modificar el atributo edad por fecha de nacimiento. Faltan las clases relacionadas a ciudades, provincias, cultivos, jardines y crecimiento.
+
+* Logra realizar Commit: queda registro de participación de todos los miembros del grupo.
+
+![image](https://github.com/SoledadQuiroz/FullStack-ProyectoIntegrador/assets/87397976/020efb31-bb6c-400f-b095-36568544dde7)
+
+
+* Logra mantener actualizado el Kanban del proyecto. LOGRADO
+
+* Logra mantener actualizado el doc IEEE830. LOGRADO
+
+* Logra mantener actualizado el flujo de las Issues. LOGRADO
+
+* Logra realizar un MERGE a la rama principal del proyecto (MAIN en el code de GitHub). LOGRADO
+
+Se evidencia el trabajo de todo el equipo en forma parcial, recuerden que para aprobar el módulo debe quedar evidencia del trabajo
+de cada uno de los estudiantes.
+Aquellas puntos que se encuentren EN PROCESO, NO LOGRADO y NO EVIDENCIA , se suman al último SPRINT.
+
+Saludos,
+Ivana
+
 # PRIMER AÑO
 
 ## Proyecto aprobado: Gardening Friend. 
